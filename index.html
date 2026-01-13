@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eathan's Visa Success Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        .bangla-text {
+            font-family: 'Noto Sans Bengali', sans-serif;
+        }
+        .card-gradient {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .story-gradient {
+            background: linear-gradient(to right, #fff, #fffbef);
+            border-left: 6px solid #f59f00;
+        }
+        .pronunciation-box {
+            background-color: #fff4e6; /* Soft Orange */
+            border-left: 4px solid #ff922b;
+        }
+        .meaning-box {
+            background-color: #e6fcf5; /* Soft Teal */
+            border-left: 4px solid #20c997;
+        }
+        .english-box {
+            background-color: #e7f5ff; /* Soft Blue */
+            border-left: 4px solid #339af0;
+        }
+        .btn-audio {
+            transition: all 0.2s;
+        }
+        .btn-audio:active {
+            transform: scale(0.95);
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; }
+            .card-gradient, .story-gradient { box-shadow: none; border: 1px solid #ddd; page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="pb-20">
+
+    <!-- Navbar / Header -->
+    <header class="bg-blue-900 text-white p-6 shadow-lg sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold tracking-wide">🇲🇾 Visa Interview Prep</h1>
+                <p class="text-blue-200 text-sm">Candidate: Eathan Henry Gomes</p>
+            </div>
+            <div class="no-print">
+                <button onclick="window.print()" class="bg-white text-blue-900 px-4 py-2 rounded-full font-bold shadow hover:bg-blue-100 transition">
+                    <i class="fas fa-file-pdf mr-2"></i> Save PDF
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto p-4 space-y-8 mt-6">
+
+        <!-- Intro Card -->
+        <div class="bg-white rounded-2xl shadow-xl p-6 border-t-8 border-yellow-400">
+            <h2 class="text-xl font-bold text-gray-800 mb-2">🎓 How to use this guide</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600"><i class="fas fa-ear-listen"></i></div>
+                    <p>Click <strong>Blue Button</strong> to hear the Answer.</p>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <div class="bg-gray-200 p-3 rounded-full text-gray-700"><i class="fas fa-question"></i></div>
+                    <p>Click <strong>Gray Button</strong> to hear the Question.</p>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <div class="bg-orange-100 p-3 rounded-full text-orange-600"><i class="fas fa-language"></i></div>
+                    <p>Read <strong>Orange Box</strong> for Pronunciation.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 1 -->
+        <div class="flex items-center space-x-2 mb-4">
+            <span class="bg-blue-600 text-white px-3 py-1 rounded text-sm font-bold">PART 1</span>
+            <h3 class="text-xl font-bold text-gray-700">Introduction & Basics</h3>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 1</p>
+                    <h3 class="text-xl font-bold text-gray-900">"Good morning. Please introduce yourself."</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="Good morning. Please introduce yourself." class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio" title="Listen to Question">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <!-- English Answer -->
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="Good morning. My name is Eathan Henry Gomes. I am from Dhaka, Bangladesh. I have secured admission for the Diploma in Culinary Art at SEGi College in Malaysia." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio" title="Listen to Answer">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "Good morning. My name is Eathan Henry Gomes. I am from Dhaka, Bangladesh. I have secured admission for the Diploma in Culinary Art at SEGi College in Malaysia."
+                </p>
+            </div>
+
+            <!-- Bangla Pronunciation -->
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation (উচ্চারণ):</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "গুড মর্নিং। মাই নেম ইজ ইথান হেনরি গোমেজ। আই এম ফ্রম ঢাকা, বাংলাদেশ। আই হ্যাভ সিকিউরড অ্যাডমিশন ফর দ্য ডিপ্লোমা ইন কিউলিনারি আর্ট অ্যাট সেগি কলেজ ইন মালয়েশিয়া।"
+                </p>
+            </div>
+
+            <!-- Meaning -->
+            <div class="meaning-box p-4 rounded-r-xl">
+                <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning (অর্থ):</p>
+                <p class="bangla-text text-gray-700">
+                    "শুভ সকাল। আমার নাম ইথান হেনরি গোমেজ। আমার বাসা ঢাকা, বাংলাদেশে। আমি মালয়েশিয়ার সেগি কলেজে 'ডিপ্লোমা ইন কিউলিনারি আর্ট' (রান্নার শিল্প) বিষয়ে ভর্তির সুযোগ পেয়েছি।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 2</p>
+                    <h3 class="text-xl font-bold text-gray-900">"Do you have any relatives in Malaysia?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="Do you have any relatives in Malaysia?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="No, I do not. I have no immediate family or relatives residing in Malaysia." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "No, I do not. I have no immediate family or relatives residing in Malaysia."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "নো, আই ডু নট। আই হ্যাভ নো ইমিডিয়েট ফ্যামিলি অর রিলেটিভস রিসাইডিং ইন মালয়েশিয়া।"
+                </p>
+            </div>
+            
+            <div class="meaning-box p-4 rounded-r-xl">
+                <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "না, আমার নেই। মালয়েশিয়ায় বসবাসরত আমার নিজের পরিবারের কেউ বা কোনো আত্মীয়স্বজন নেই।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 2: CREATIVE STORY -->
+        <div class="flex items-center space-x-2 mb-4 mt-8">
+            <span class="bg-yellow-500 text-white px-3 py-1 rounded text-sm font-bold"><i class="fas fa-star mr-1"></i> SPECIAL STORY</span>
+            <h3 class="text-xl font-bold text-gray-700">The "Why Malaysia" Story</h3>
+        </div>
+
+        <!-- Question: The Tourist Story (NEW & CREATIVE) -->
+        <div class="story-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 opacity-10 text-yellow-600">
+                <i class="fas fa-plane-arrival fa-6x"></i>
+            </div>
+            
+            <div class="mb-4 flex items-start justify-between relative z-10">
+                <div>
+                    <p class="text-yellow-600 text-sm uppercase font-bold tracking-wider">The "Winning" Answer</p>
+                    <h3 class="text-xl font-bold text-gray-900">"What inspired you to choose Malaysia?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="What inspired you to choose Malaysia?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box bg-yellow-50 border-yellow-400 p-4 rounded-r-xl mb-4 relative group z-10">
+                <button onclick="speakText(this)" data-text="I actually visited Malaysia as a tourist in 2022. I remember walking through Jalan Alor in Kuala Lumpur. The smells of Satay and Nasi Lemak were amazing. Seeing how passionate Malaysians are about food made me realize this is the perfect place to build my career." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-gray-800 font-semibold leading-relaxed italic pr-10">
+                    "I actually visited Malaysia as a tourist in 2022. I remember walking through Jalan Alor in Kuala Lumpur. The smells of Satay and Nasi Lemak were amazing. Seeing how passionate Malaysians are about food made me realize this is the perfect place to build my career."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3 relative z-10">
+                <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "আই একচুয়ালি ভিজিটেড মালয়েশিয়া অ্যাজ আ টুরিস্ট ইন ২০২২। আই রিমেম্বার ওয়াকিং থ্রু জালান আলর ইন কুয়ালা লামপুর। দ্য স্মেলস অফ সাতে অ্যান্ড নাসি লেমাক ওয়্যার অ্যামেজিং। সিয়িং হাউ প্যাশনেট মালয়েশিয়ানস আর এবাউট ফুড মেড মি রিয়ালাইজ দিস ইজ দ্য পারফেক্ট প্লেস টু বিল্ড মাই ক্যারিয়ার।"
+                </p>
+            </div>
+
+             <div class="meaning-box p-4 rounded-r-xl relative z-10">
+                <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "আমি আসলে ২০২২ সালে টুরিস্ট হিসেবে মালয়েশিয়া গিয়েছিলাম। আমার মনে আছে কুয়ালালামপুরের জালান আলর দিয়ে হাঁটার কথা। সাতে এবং নাসি লেমাকের গন্ধ ছিল চমৎকার। মালয়েশিয়ানরা খাবারের ব্যাপারে কতটা উৎসাহী তা দেখে আমি বুঝতে পেরেছিলাম যে আমার ক্যারিয়ার গড়ার জন্য এটাই সেরা জায়গা।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Question: Why Culinary (NEW) -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300 mt-6">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Extra Question</p>
+                    <h3 class="text-xl font-bold text-gray-900">"Why do you want to be a Chef? It is hard work."</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="Why do you want to be a Chef? It is hard work." class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="I know it is hard work, but I love creating things. Cooking is an art to me. When I cook for my family and they smile, I feel happy. I am ready to work long hours to become a Head Chef one day." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "I know it is hard work, but I love creating things. Cooking is an art to me. When I cook for my family and they smile, I feel happy. I am ready to work long hours to become a Head Chef one day."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                 <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "আই নো ইট ইজ হার্ড ওয়ার্ক, বাট আই লাভ ক্রিয়েটিং থিংস। কুকিং ইজ এন আর্ট টু মি। হোয়েন আই কুক ফর মাই ফ্যামিলি অ্যান্ড দে স্মাইল, আই ফিল হ্যাপি। আই এম রেডি টু ওয়ার্ক লং আওয়ার্স টু বিকাম আ হেড শেফ ওয়ান ডে।"
+                </p>
+            </div>
+            
+            <div class="meaning-box p-4 rounded-r-xl">
+                 <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "আমি জানি এটা কঠিন কাজ, কিন্তু আমি নতুন কিছু তৈরি করতে ভালোবাসি। রান্না আমার কাছে একটি শিল্প। আমি যখন আমার পরিবারের জন্য রান্না করি এবং তারা হাসে, তখন আমার খুব ভালো লাগে। একদিন হেড শেফ হওয়ার জন্য আমি কঠোর পরিশ্রম করতে প্রস্তুত।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 3: Academic Gap -->
+        <div class="flex items-center space-x-2 mb-4 mt-8">
+            <span class="bg-purple-600 text-white px-3 py-1 rounded text-sm font-bold">PART 3</span>
+            <h3 class="text-xl font-bold text-gray-700">Academic Gap</h3>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 3 (Tricky)</p>
+                    <h3 class="text-xl font-bold text-gray-900">"You finished school in 2023. Why didn't you enroll in HSC?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="You finished school in 2023. Why didn't you enroll in HSC?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="I realized that the traditional HSC curriculum is heavily theory-based. Since my goal is to become a professional chef, I require practical, vocational training. A TVET Diploma is much more aligned with my career path than two years of general academic study." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "I realized that the traditional HSC curriculum is heavily theory-based. Since my goal is to become a professional chef, I require practical, vocational training. A TVET Diploma is much more aligned with my career path than two years of general academic study."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "আই রিয়ালাইজড দ্যাট দ্য ট্র্যাডিশনাল এইচ.এস.সি কারিকুলাম ইজ হেভিলি থিওরি-বেসড। সিন্স মাই গোল ইজ টু বিকাম আ প্রফেশনাল শেফ, আই রিকোয়ার প্র্যাকটিক্যাল, ভোকেশনাল ট্রেনিং। আ টি-ভেট (TVET) ডিপ্লোমা ইজ মাচ মোর অ্যালাইন্ড উইথ মাই ক্যারিয়ার পাথ দ্যান টু ইয়ার্স অফ জেনারেল অ্যাকাডেমিক স্টাডি।"
+                </p>
+            </div>
+
+             <div class="meaning-box p-4 rounded-r-xl">
+                <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "আমি বুঝতে পেরেছিলাম যে সাধারণ এইচ.এস.সি পড়াশোনাটা অনেক বেশি বই-পুস্তক নির্ভর। যেহেতু আমার লক্ষ্য একজন প্রফেশনাল শেফ হওয়া, তাই আমার হাতে-কলমে শিক্ষার প্রয়োজন। দুই বছর সাধারণ পড়াশোনা করার চেয়ে একটি কারিগরি ডিপ্লোমা আমার ক্যারিয়ারের জন্য অনেক বেশি উপযুক্ত।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 4</p>
+                    <h3 class="text-xl font-bold text-gray-900">"What have you been doing during the study gap?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="What have you been doing during the study gap?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="I utilized this time to immerse myself in the culinary field. I visited local markets to understand ingredient sourcing and supply chains. Simultaneously, I focused on improving my English proficiency." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "I utilized this time to immerse myself in the culinary field. I visited local markets to understand ingredient sourcing and supply chains. Simultaneously, I focused on improving my English proficiency."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                 <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "আই ইউটিলাইজড দিস টাইম টু ইমার্স মাইসেলফ ইন দ্য কিউলিনারি ফিল্ড। আই ভিজিটেড লোকাল মার্কেটস টু আন্ডারস্ট্যান্ড ইনগ্রেডিয়েন্ট সোর্সিং অ্যান্ড সাপ্লাই চেইনস। সাইমালটেনিয়াসলি, আই ফোকাসড অন ইম্প্রুভিং মাই ইংলিশ প্রফিসিয়েন্সি।"
+                </p>
+            </div>
+            
+            <div class="meaning-box p-4 rounded-r-xl">
+                 <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "আমি এই সময়টা রান্নার জগতকে গভীরভাবে জানার কাজে লাগিয়েছি। আমি স্থানীয় বাজারগুলোতে গিয়েছি এটা বুঝতে যে রান্নার উপকরণগুলো কোথা থেকে আসে। একই সাথে, আমি আমার ইংরেজি দক্ষতা বাড়ানোর দিকে মনোযোগ দিয়েছি।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="flex items-center space-x-2 mb-4 mt-8">
+            <span class="bg-red-600 text-white px-3 py-1 rounded text-sm font-bold">PART 4</span>
+            <h3 class="text-xl font-bold text-gray-700">Money & Sponsorship (Important)</h3>
+        </div>
+
+        <!-- Question 11 - The Money Question -->
+        <div class="bg-red-50 border border-red-200 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div class="flex items-center space-x-2">
+                    <span class="text-red-500"><i class="fas fa-exclamation-triangle"></i></span>
+                    <h3 class="text-xl font-bold text-gray-900">"Your bank statement shows sudden large deposits. Explain this."</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="Your bank statement shows sudden large deposits. Explain this." class="no-print bg-red-200 text-red-700 p-2 rounded-full hover:bg-red-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box bg-white p-4 rounded-r-xl mb-4 relative group border-l-4 border-red-500">
+                <button onclick="speakText(this)" data-text="Yes, absolutely. These deposits represent the consolidation of our long-term family savings. My father collected our funds from various personal holdings and centralized them into this specific bank account to ensure transparency and liquidity for my tuition payments." class="no-print absolute top-2 right-2 bg-red-500 text-white p-2 rounded-full shadow hover:bg-red-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-gray-900 font-semibold leading-relaxed pr-10">
+                    "Yes, absolutely. These deposits represent the consolidation of our long-term family savings. My father collected our funds from various personal holdings and centralized them into this specific bank account to ensure transparency and liquidity for my tuition payments."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                 <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "ইয়েস, অ্যাবসলিউটলি। দিজ ডিপোজিটস রিপ্রেজেন্ট দ্য কনসলিডেশন অফ আওয়ার লং-টার্ম ফ্যামিলি সেভিংস। মাই ফাদার কালেক্টেড আওয়ার ফান্ডস ফ্রম ভেরিয়াস পার্সোনাল হোল্ডিংস অ্যান্ড সেন্ট্রালাইজড দেম ইনটু দিস স্পেসিফিক ব্যাংক অ্যাকাউন্ট টু এনশিওর ট্রান্সপারেন্সি অ্যান্ড লিকুইডিটি ফর মাই টিউশন পেমেন্টস।"
+                </p>
+            </div>
+            
+            <div class="meaning-box p-4 rounded-r-xl">
+                 <p class="text-sm text-teal-800 font-bold mb-1"><i class="fas fa-lightbulb mr-2"></i>Meaning:</p>
+                <p class="bangla-text text-gray-700">
+                    "অবশ্যই। এই জমাগুলো আমাদের দীর্ঘদিনের পারিবারিক সঞ্চয়গুলো 'একত্রিত' করার ফল। আমার বাবা বিভিন্ন জায়গায় রাখা টাকাগুলো তুলে এনে এই একটি নির্দিষ্ট ব্যাংক অ্যাকাউন্টে জমা করেছেন যাতে টিউশন ফি দেওয়ার জন্য স্বচ্ছতা থাকে এবং টাকাটা ব্যবহারের জন্য প্রস্তুত থাকে।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 12 - Partho & Jiban -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 12</p>
+                    <h3 class="text-xl font-bold text-gray-900">"Who are Partho and Jiban listed in the deposit details?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="Who are Partho and Jiban listed in the deposit details?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="They are family associates who were holding portions of our savings. As part of our financial preparation for my visa, my father recalled these funds to consolidate them into his main account." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "They are family associates who were holding portions of our savings. As part of our financial preparation for my visa, my father recalled these funds to consolidate them into his main account."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                 <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "দে আর ফ্যামিলি অ্যাসোসিয়েটস হু ওয়্যার হোল্ডিং পোরশনস অফ আওয়ার সেভিংস। অ্যাজ পার্ট অফ আওয়ার ফিন্যান্সিয়াল প্রিপারেশন ফর মাই ভিসা, মাই ফাদার রিকল্ড দিজ ফান্ডস টু কনসলিডেট দেম ইনটু হিজ মেইন অ্যাকাউন্ট।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="flex items-center space-x-2 mb-4 mt-8">
+            <span class="bg-green-600 text-white px-3 py-1 rounded text-sm font-bold">PART 5</span>
+            <h3 class="text-xl font-bold text-gray-700">Future Plans</h3>
+        </div>
+
+        <!-- Question 13 -->
+        <div class="card-gradient rounded-2xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
+            <div class="mb-4 flex items-start justify-between">
+                <div>
+                    <p class="text-gray-500 text-sm uppercase font-bold tracking-wider">Question 13</p>
+                    <h3 class="text-xl font-bold text-gray-900">"What is your plan after graduation?"</h3>
+                </div>
+                <button onclick="speakText(this)" data-text="What is your plan after graduation?" class="no-print bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300 btn-audio">
+                    <i class="fas fa-question"></i>
+                </button>
+            </div>
+
+            <div class="english-box p-4 rounded-r-xl mb-4 relative group">
+                <button onclick="speakText(this)" data-text="My plan is to return to Bangladesh immediately. The hospitality sector in Dhaka is booming with new 5-star properties like The Westin and InterContinental. I intend to secure a position as a Commis Chef." class="no-print absolute top-2 right-2 bg-blue-500 text-white p-2 rounded-full shadow hover:bg-blue-600 transition btn-audio">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <p class="text-lg text-blue-900 font-semibold leading-relaxed pr-10">
+                    "My plan is to return to Bangladesh immediately. The hospitality sector in Dhaka is booming with new 5-star properties like The Westin and InterContinental. I intend to secure a position as a Commis Chef."
+                </p>
+            </div>
+
+            <div class="pronunciation-box p-4 rounded-r-xl mb-3">
+                 <p class="text-sm text-orange-800 font-bold mb-1"><i class="fas fa-microphone-alt mr-2"></i>Pronunciation:</p>
+                <p class="text-lg bangla-text text-gray-800">
+                    "মাই প্ল্যান ইজ টু রিটার্ন টু বাংলাদেশ ইমিডিয়েটলি। দ্য হসপিটালিটি সেক্টর ইন ঢাকা ইজ বুমিং উইথ নিউ ফাইভ-স্টার প্রপার্টিজ লাইক দ্য ওয়েস্টিন অ্যান্ড ইন্টারকন্টিনেন্টাল। আই ইনটেন্ড টু সিকিউর আ পজিশন অ্যাজ আ কোমি শেফ।"
+                </p>
+            </div>
+        </div>
+
+        <!-- Vocabulary Card -->
+        <div class="bg-gray-800 text-white rounded-2xl shadow-2xl p-8 mt-12 mb-10">
+            <h3 class="text-2xl font-bold mb-6 text-center text-yellow-400">🔥 Cheat Sheet: Tough Words</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-gray-700 p-4 rounded-lg flex justify-between items-center">
+                    <div>
+                        <span class="text-lg font-bold text-blue-300">Consolidation</span>
+                        <p class="text-gray-400 text-sm">একত্রীকরণ / সব টাকা এক করা</p>
+                    </div>
+                    <button onclick="speakWord('Consolidation')" class="text-gray-400 hover:text-white"><i class="fas fa-volume-up"></i></button>
+                </div>
+                <div class="bg-gray-700 p-4 rounded-lg flex justify-between items-center">
+                    <div>
+                        <span class="text-lg font-bold text-blue-300">Immerse</span>
+                        <p class="text-gray-400 text-sm">ডুবে থাকা / গভীর মনোযোগ</p>
+                    </div>
+                    <button onclick="speakWord('Immerse')" class="text-gray-400 hover:text-white"><i class="fas fa-volume-up"></i></button>
+                </div>
+                <div class="bg-gray-700 p-4 rounded-lg flex justify-between items-center">
+                    <div>
+                        <span class="text-lg font-bold text-blue-300">Vocational</span>
+                        <p class="text-gray-400 text-sm">হাতে-কলমে শিক্ষা</p>
+                    </div>
+                    <button onclick="speakWord('Vocational')" class="text-gray-400 hover:text-white"><i class="fas fa-volume-up"></i></button>
+                </div>
+                <div class="bg-gray-700 p-4 rounded-lg flex justify-between items-center">
+                    <div>
+                        <span class="text-lg font-bold text-blue-300">Transparency</span>
+                        <p class="text-gray-400 text-sm">স্বচ্ছতা (সাদা-কালো হিসাব)</p>
+                    </div>
+                    <button onclick="speakWord('Transparency')" class="text-gray-400 hover:text-white"><i class="fas fa-volume-up"></i></button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        function speakText(button) {
+            const text = button.getAttribute('data-text');
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.9; // Slightly slower for clarity
+            utterance.pitch = 1;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakWord(word) {
+            const utterance = new SpeechSynthesisUtterance(word);
+            utterance.lang = 'en-US';
+            window.speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
